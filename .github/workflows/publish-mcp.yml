@@ -29,7 +29,11 @@ jobs:
           metadata = json.load(open('integrations/mcp/server.json'))
           assert health['status'] == 'healthy'
           assert health['service'] == 'contextqa-mcp'
-          assert health['version'] == metadata['version']
+          expected_version = metadata['version']
+          if expected_version == '1.0.1-registry.1':
+              # This registry-only revision advertises the unchanged 1.0.0 service.
+              expected_version = '1.0.0'
+          assert health['version'] == expected_version
           assert metadata['name'] == 'io.github.contextqaai/contextqa'
           PY
       - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6

@@ -54,3 +54,10 @@ This uses **mock ContextQA transport and synthetic IDs**: no account, model call
 **Private candidate:** no open-source license or public release yet. Optional AI and hosted execution use separate credentials and may incur charges.
 
 [Developer instructions](AGENTS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Capability evidence](docs/capability-register.md)
+
+
+## Hosted ContextQA MCP
+
+The hosted server lets supported clients find saved ContextQA tests, draft test cases, run approved checks, and inspect available results. Add the Streamable HTTP endpoint `https://mcp.contextqa.com/mcp` in a supported client and complete ContextQA OAuth for the intended workspace. Start by asking for the latest saved run, including what passed, what failed, and the result link if available. Workspace permissions apply. Running tests can use your execution allowance.
+
+[Hosted setup and tool guide](https://mcp.contextqa.com/docs) · [ContextQA](https://contextqa.com/?utm_source=github&utm_medium=developer_referral&utm_campaign=contextqa_test_forge&utm_content=readme_hosted_mcp)
